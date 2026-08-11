@@ -24,7 +24,7 @@ JavaScript (Vanilla)
 
 📦 Installation & Setup
 
-git clone https://github.com/YOUR_USERNAME/matterful.git
+git clone https://github.com/Goodmid/matterful.git
 cd matterful
 
 Run locally: index.html
@@ -89,7 +89,7 @@ JavaScript (Vanilla)
 
 📦 Установка и настройка
 
-git clone https://github.com/YOUR_USERNAME/matterful.git
+git clone https://github.com/Goodmid/matterful.git
 cd matterful
 
 Запуск локально: index.html
